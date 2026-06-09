@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Caluculator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+#container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+#caluculator{
+    background:#ffffff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+#keyboard{
+    display:grid;
+    grid-template-columns:repeat(4,80px);
+    gap:12px;
+}
+
+button{
+    height:70px;
+    border:none;
+    border-radius:15px;
+    font-size:22px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.number{
+    background:#f1f3f6;
+    color:#333;
+}
+
+.number:hover{
+    background:#dfe6e9;
+    transform:translateY(-3px);
+}
+
+.operator{
+    background:#667eea;
+    color:white;
+}
+
+.operator:hover{
+    background:#5568d8;
+    transform:translateY(-3px);
+}
+
+#clear{
+    background:#ff6b6b;
+}
+
+#clear:hover{
+    background:#ee5253;
+}
+
+#backspace{
+    background:#feca57;
+    color:#333;
+}
+
+#backspace:hover{
+    background:#ffb142;
+}
+
+#\= {
+    background:#2ed573;
+    color:white;
+}
+
+#\=:hover{
+    background:#20bf6b;
+}
+
+.empty{
+    background:transparent;
+    cursor:default;
+    box-shadow:none;
+}
+
+.empty:hover{
+    transform:none;
+}
+</style>
+</head>
+<body>
+    <div id="container">
+
+        <div id="caluculator">
+
+            <div id="keyboard">
+
+
+                <button class="operator" id="clear">C</button>
+                <button class="operator" id="backspace">CE</button>
+                <button class="operator" id="%">%</button>
+                <button class="operator" id="/">&#247;</button>
+                <button class="number" id="7">7</button>
+                <button class="number" id="8">8</button>
+                <button class="number" id="9">9</button>
+                <button class="operator" id="*">*</button>
+                <button class="number" id="4">4</button>
+                <button class="number" id="5">5</button>
+                <button class="number" id="6">6</button>
+                <button class="operator" id="-">-</button>
+                <button class="number" id="1">1</button>
+                <button class="number" id="2">2</button>
+                <button class="number" id="3">3</button>
+                <button class="operator" id="+">+</button>
+                <button class="empty" id="empty"></button>
+                <button class="number" id="0">0</button>
+                <button class="empty" id="empty"></button>
+                <button class="operator" id="=">=</button>
+
+
+            </div>
+
+        </div>
+
+    </div>
+    
+</body>
+</html>
